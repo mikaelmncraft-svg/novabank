@@ -1,0 +1,10 @@
+{
+  "name": "novabank-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NovaBank — demonstracao visual de banco digital, sem transacoes reais.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.21.2" }
+}
